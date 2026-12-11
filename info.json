@@ -1,19 +1,19 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 2,
     "end_datetime": "2026-12-10T00:39:18.496977",
     "end_epoch": 1796863158.496977,
     "issue_link": "https://github.com/mitchellkrogza/Top-Attacking-IP-Addresses-Against-Wordpress-Sites/issues/new",
     "link": "https://raw.githubusercontent.com/mitchellkrogza/Top-Attacking-IP-Addresses-Against-Wordpress-Sites/master/wordpress-attacking-ips.txt",
     "name": "Top-Attacking-IP-Addresses-Against-Wordpress-Sites",
-    "previous_end_datetime": "2026-12-08T21:53:37.593853",
-    "previous_end_epoch": 1796766817.593853,
-    "previous_start_datetime": "2026-12-08T21:32:45.112012",
-    "previous_start_epoch": 1796765565.112012,
+    "previous_end_datetime": "2026-12-10T00:39:18.496977",
+    "previous_end_epoch": 1796863158.496977,
+    "previous_start_datetime": "2026-12-10T00:19:24.300236",
+    "previous_start_epoch": 1796861964.300236,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/mitchellkrogza/Top-Attacking-IP-Addresses-Against-Wordpress-Sites/master/wordpress-attacking-ips.txt",
-    "start_datetime": "2026-12-10T00:19:24.300236",
-    "start_epoch": 1796861964.300236
+    "start_datetime": "2026-12-11T03:24:47.218102",
+    "start_epoch": 1796959487.218102
 }
